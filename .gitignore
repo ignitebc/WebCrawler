@@ -9,7 +9,7 @@ dist/
 *.exe
 
 # Secrets
-
+.vs/
 
 # OS
 .DS_Store
