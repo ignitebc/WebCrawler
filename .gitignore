@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+*.exe
+
+# Secrets
+
+
+# OS
+.DS_Store
+Thumbs.db
